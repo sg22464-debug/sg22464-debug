@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Sandeep Gupta
 
-<!--
-**sg22464-debug/sg22464-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Azure DevOps Engineer | DevSecOps | AIOps
 
-Here are some ideas to get you started:
+I am an Azure DevOps Engineer with 9+ years of IT experience, specializing in Azure Cloud, Terraform, CI/CD, and DevOps automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills & Technologies
+
+* ☁️ Microsoft Azure
+* 🔧 Terraform
+* 🔄 Azure DevOps & CI/CD
+* 🐳 Docker
+* ☸️ Kubernetes
+* 🔐 DevSecOps
+* 🤖 AIOps
+* 📊 Prometheus & Grafana
+* 🌐 Azure Networking
+* 🔥 Azure Firewall
+* 🔑 Azure Key Vault
+* 🐙 Git & GitHub
+
+### 🎯 Currently Learning
+
+* AIOps
+* Kubernetes
+* Cloud Security
+* Infrastructure as Code
+* AI-powered Monitoring & Automation
+
+### 📚 My Goal
+
+To build real-world Azure DevOps, DevSecOps and AIOps projects and continuously improve my cloud automation and security skills.
+
+### 📂 Featured Projects
+
+Coming soon...
+
+### 📫 Connect with Me
+
+GitHub: [sg22464-debug](https://github.com/sg22464-debug)
