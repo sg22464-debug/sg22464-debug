@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Sandeep Gupta — Principal DevSecOps &amp; Enterprise Azure Cloud Architect</title>
+  <desc id="description">GitHub profile banner for Sandeep Gupta showcasing 9+ years of Enterprise Azure Architecture, CAF Landing Zones, Hub-and-Spoke Zero Trust Networking, Terraform IaC, Azure DevSecOps, Cloud Migrations, and FinOps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040E1E"/>
+      <stop offset="50%" stop-color="#0A254D"/>
+      <stop offset="100%" stop-color="#005BA1"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#50E6FF"/>
+      <stop offset="55%" stop-color="#00B4FF"/>
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nodeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#50E6FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="82%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#00B4FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#040E1E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#50E6FF" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#ambient)"/>
+
+  <!-- Subtle Right-Side Hub-and-Spoke Topology Graphic -->
+  <g transform="translate(835, 36)">
+    <!-- Outer radar rings -->
+    <circle cx="170" cy="124" r="126" fill="none" stroke="#50E6FF" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="6 6"/>
+    <circle cx="170" cy="124" r="88" fill="url(#nodeGlow)" stroke="#50E6FF" stroke-width="1.2" stroke-opacity="0.28"/>
+
+    <!-- Spoke connectors -->
+    <line x1="170" y1="124" x2="72" y2="56" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+    <line x1="170" y1="124" x2="268" y2="56" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+    <line x1="170" y1="124" x2="62" y2="188" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+    <line x1="170" y1="124" x2="278" y2="188" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+    <line x1="170" y1="124" x2="170" y2="22" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+    <line x1="170" y1="124" x2="170" y2="226" stroke="#50E6FF" stroke-width="1.6" stroke-opacity="0.48"/>
+
+    <!-- Spoke Nodes -->
+    <g fill="#0A254D" stroke="#50E6FF" stroke-width="1.8">
+      <circle cx="72" cy="56" r="17"/>
+      <circle cx="268" cy="56" r="17"/>
+      <circle cx="62" cy="188" r="17"/>
+      <circle cx="278" cy="188" r="17"/>
+      <circle cx="170" cy="22" r="16"/>
+      <circle cx="170" cy="226" r="16"/>
+    </g>
+    <g fill="#7CEBFF" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+      <text x="72" y="59">IAC</text>
+      <text x="268" y="59">SEC</text>
+      <text x="62" y="191">NET</text>
+      <text x="278" y="191">FIN</text>
+      <text x="170" y="25">CAF</text>
+      <text x="170" y="229">OPS</text>
+    </g>
+
+    <!-- Central Hub Cloud Emblem -->
+    <circle cx="170" cy="124" r="44" fill="#061D3D" stroke="#50E6FF" stroke-width="2.2"/>
+    <path d="M174 103 C161 95 144 101 143 116 C130 117 125 134 137 142 H188 C203 142 208 122 195 114 C192 101 182 99 174 103 Z" fill="#FFFFFF" opacity="0.96"/>
+    <rect x="148" y="149" width="44" height="3.5" rx="1.75" fill="#50E6FF"/>
+  </g>
+
+  <!-- Left Content Area -->
+  <!-- Top Eyebrow Pill -->
+  <rect x="56" y="34" width="468" height="28" rx="14" fill="#0D366B" stroke="#50E6FF" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="74" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#7CEBFF">DEVSECOPS  •  AZURE CLOUD ARCHITECTURE  •  AIOPS</text>
+
+  <!-- Main Heading -->
+  <text x="56" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">Sandeep Gupta</text>
+
+  <!-- Role Title -->
+  <text x="56" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#9BD7FF">Enterprise Cloud &amp; DevSecOps Architect  |  9+ Years IT Experience</text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="178" width="590" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Capability Tagline -->
+  <text x="56" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#E3F2FD">100+ App Migrations  •  CAF Landing Zones  •  Hub-Spoke &amp; Zero Trust</text>
+  <text x="56" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#A9D6FF">Terraform IaC  •  Azure DevSecOps CI/CD  •  FinOps  •  HA / DR  •  Vendor Governance</text>
+
+  <!-- Bottom Pill Badges -->
+  <g transform="translate(56, 264)">
+    <rect x="0" y="0" width="132" height="24" rx="6" fill="#0D366B" stroke="#50E6FF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="66" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E3F2FD" text-anchor="middle">Zero Trust Security</text>
+
+    <rect x="142" y="0" width="138" height="24" rx="6" fill="#0D366B" stroke="#50E6FF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="211" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E3F2FD" text-anchor="middle">Policy-as-Code (CAF)</text>
+
+    <rect x="290" y="0" width="146" height="24" rx="6" fill="#0D366B" stroke="#50E6FF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="363" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E3F2FD" text-anchor="middle">Shift-Left Automation</text>
+
+    <rect x="446" y="0" width="136" height="24" rx="6" fill="#0D366B" stroke="#50E6FF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="514" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#E3F2FD" text-anchor="middle">FinOps &amp; Observability</text>
+  </g>
+
+  <!-- Subtle Bottom Border Accent -->
+  <rect x="0" y="314" width="1200" height="6" rx="3" fill="#0078D4" opacity="0.75"/>
+</svg>
